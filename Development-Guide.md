@@ -25,14 +25,9 @@ docker-compose \
 | RabbitMQ (Web) | http://localhost:15672                      |
 | Flask          | http://localhost:5000                       |
 
-# Build Image for development
+# Build Image
 
 ```bash
-docker build --build-arg INSTALL_DEV=true --tag tomy0000000/tubee .
-```
-
-# Build Image for release
-
-```bash
+poetry export -f requirements.txt --output requirements.txt
 docker build --tag tomy0000000/tubee .
 ```
