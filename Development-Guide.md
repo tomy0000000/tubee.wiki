@@ -3,9 +3,7 @@
 - Start Containers
 
 ```bash
-docker-compose \
-	--file docker-compose.dev.yml \
-	up --detach --build
+poetry run flask docker up --detach
 ```
 
 - Run Migration
