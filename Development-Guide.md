@@ -3,6 +3,7 @@
 - Start Containers
 
 ```bash
+poetry install
 poetry run flask docker up --detach
 ```
 
