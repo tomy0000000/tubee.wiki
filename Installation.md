@@ -1,8 +1,6 @@
-ℹ️ It is strongly recommended to host this app on a 24/7 accessible environment (e.g. AWS, GCP, Azure,...), to make sure you won't miss any new video notification.
+It is strongly recommended to host this app on a 24/7 accessible environment (e.g. AWS, GCP, Azure,...), to make sure you won't miss any new video notification.
 
-1. Install Docker + Docker Compose
-    * [Docker Engine](https://docs.docker.com/engine/install/)
-    * [Docker Compose](https://docs.docker.com/compose/install/)
+1. Install [Docker](https://docs.docker.com/engine/install/) + [Docker Compose](https://docs.docker.com/compose/install/)
 
 2. Clone this project
 
@@ -10,13 +8,21 @@
 git clone https://github.com/tomy0000000/Tubee.git
 ```
 
-3. Generate config
+3. (Optional) Disable built-in Postgres by activate `docker-compose.override.yml`
+
+Skip if you prefer the built-in database solution. Note, Even though any database support by [SQLAlchemy](https://docs.sqlalchemy.org/en/14/dialects/) would allow you to launch the app, but not all of them functions as expected to Postgres, try at your own risk.
+
+```shell
+cp instance/docker-compose.override.yml .
+```
+
+4. Generate config
 
 ```shell
 # TODO
 ```
 
-4. Launch Service
+5. Launch Service
 
 ```shell
 docker-compose up --detach
