@@ -10,7 +10,7 @@ git clone https://github.com/tomy0000000/Tubee.git
 
 3. (Optional) Disable built-in Postgres by activate `docker-compose.override.yml`
 
-Skip if you prefer the built-in database solution. Note, Even though any database support by [SQLAlchemy](https://docs.sqlalchemy.org/en/14/dialects/) would allow you to launch the app, but not all of them functions as expected to Postgres, try at your own risk.
+Skip if you prefer the built-in database solution. Be aware that even though any database support by [SQLAlchemy](https://docs.sqlalchemy.org/en/14/dialects/) would allow you to launch the app, but not all of them functions as expected to Postgres, try at your own risk.
 
 ```shell
 cp instance/docker-compose.override.yml .
@@ -19,8 +19,10 @@ cp instance/docker-compose.override.yml .
 4. Generate config
 
 ```shell
-# TODO
+cp instance/production.template.env production.env
 ```
+
+and then manually fill in each field.
 
 5. Launch Service
 
