@@ -16,10 +16,10 @@ Skip if you prefer the built-in database solution. Be aware that even though any
 cp instance/docker-compose.override.yml .
 ```
 
-4. Generate config
+4. Generate config and place the `client_secret.json` from YouTube Data API in `instance/`
 
 ```shell
-cp instance/production.template.env production.env
+cp instance/production.template.env instance/production.env
 ```
 
 and then manually fill in each field.
