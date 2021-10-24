@@ -29,3 +29,5 @@ and then manually fill in each field.
 ```shell
 docker-compose up --detach
 ```
+
+6. Tubee should now be accessible at http://127.0.0.1:5000
