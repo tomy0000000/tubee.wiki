@@ -4,15 +4,16 @@
 
 ```bash
 poetry install
-poetry run flask docker up --detach
+```
+
+```bash
+docker compose --file docker-compose.dev.yml up
 ```
 
 - Run Migration
 
 ```bash
-docker-compose \
-	--file docker-compose.dev.yml \
-	exec tubee flask deploy
+docker compose --file docker-compose.dev.yml exec tubee flask deploy
 ```
 
 # Accessing appication and backends
