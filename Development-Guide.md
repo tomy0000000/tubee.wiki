@@ -1,16 +1,43 @@
 # Setup
 
-- Start Containers
+- Install specific python interpreter
+
+```bash
+pyenv install $(cat .python-version)
+```
+
+- Setup virtual environment
+
+```bash
+pyenv shell $(cat .python-version)
+poetry env use $(pyenv which python)
+```
+
+- Install dependencies and generate lock file
 
 ```bash
 poetry install
 ```
 
+- Build image
+
+```bash
+docker compose --file docker-compose.dev.yml build
+```
+
+# Start Development Server
+
 ```bash
 docker compose --file docker-compose.dev.yml up
 ```
 
-- Run Migration
+# Run Test
+
+```bash
+poetry run flask test --coverage
+```
+
+# Run Migration
 
 ```bash
 docker compose --file docker-compose.dev.yml exec tubee flask deploy
@@ -24,10 +51,3 @@ docker compose --file docker-compose.dev.yml exec tubee flask deploy
 | RabbitMQ       | ampq://guest@localhost:5672//               |
 | RabbitMQ (Web) | http://localhost:15672                      |
 | Flask          | http://localhost:5000                       |
-
-# Build Image
-
-```bash
-poetry export -f requirements.txt --output requirements.txt
-docker build --tag tomy0000000/tubee .
-```
