@@ -31,6 +31,12 @@ docker compose --file docker-compose.dev.yml build
 docker compose --file docker-compose.dev.yml up
 ```
 
+## Create migration script
+
+```bash
+docker compose --file docker-compose.dev.yml exec tubee flask db migrate -m 'MESSAGE'
+```
+
 # Run Test
 
 ```bash
